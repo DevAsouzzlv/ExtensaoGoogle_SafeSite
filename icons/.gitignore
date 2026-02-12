@@ -1,0 +1,18 @@
+# Arquivos de Sistema
+.DS_Store
+Thumbs.db
+
+# Pastas de IDEs (VS Code, WebStorm)
+.vscode/
+.idea/
+
+# Logs e Node (se você usar npm no futuro)
+node_modules/
+npm-debug.log*
+
+# Arquivos temporários de compilação ou build
+dist/
+build/
+
+# Credenciais e Segredos (Caso use chaves de API no api-service.js)
+.env
